@@ -22,7 +22,7 @@
       pageTitle: 'Yukla Uz — YouTube video, pleylist, audio va subtitr yuklab olish (Bepul Windows dasturi)',
       navGithub: 'GitHub',
       heroBadge: "O'zbekistondagi ilk o'zbekcha YouTube yuklovchi · Bepul va Ochiq kodli",
-      heroTitle: 'YouTube video, pleylist va subtitrlarni — oson yuklab oling.',
+      heroTitle: 'YouTube video, pleylist va subtitrlarni oson yuklab oling.',
       heroSubtitle: "O'z yo'nalishida O'zbekistonda yaratilgan birinchi to'liq o'zbekcha Windows dasturi — tezkor, reklamasiz va xavfsiz.",
       downloadBtn: 'Windows uchun yuklab olish',
       portableBtn: 'Portativ (.exe)',
@@ -103,7 +103,7 @@
       pageTitle: "Yukla Uz — Uzbekistan's First Free Open-Source YouTube Downloader for Windows",
       navGithub: 'GitHub',
       heroBadge: "Uzbekistan's First in Its Category · Free & Open-Source",
-      heroTitle: 'Download YouTube videos, playlists & subtitles — effortlessly.',
+      heroTitle: 'Download YouTube videos, playlists & subtitles effortlessly.',
       heroSubtitle: "Uzbekistan's first native Uzbek-language YouTube downloader for Windows — fast, ad-free, and built for privacy.",
       downloadBtn: 'Download for Windows',
       portableBtn: 'Portable (.exe)',
@@ -184,7 +184,7 @@
       pageTitle: 'Yukla Uz — Первый в Узбекистане бесплатный загрузчик YouTube для Windows',
       navGithub: 'GitHub',
       heroBadge: 'Первый в Узбекистане в своей категории · Бесплатно и Open-Source',
-      heroTitle: 'Скачивайте видео, плейлисты и субтитры с YouTube — легко.',
+      heroTitle: 'Скачивайте видео, плейлисты и субтитры с YouTube легко.',
       heroSubtitle: 'Первое в Узбекистане Windows-приложение в своей категории — полностью на узбекском языке, без рекламы и ограничений.',
       downloadBtn: 'Скачать для Windows',
       portableBtn: 'Портативная (.exe)',
@@ -277,7 +277,6 @@
   const carouselTabs = Array.from(document.querySelectorAll('.carousel-tab'));
   const prevBtn = document.getElementById('carousel-prev');
   const nextBtn = document.getElementById('carousel-next');
-  const slideStepPill = document.getElementById('slide-step-pill');
   const slideTitle = document.getElementById('slide-title');
   const slideDesc = document.getElementById('slide-desc');
   const lightbox = document.getElementById('lightbox');
@@ -290,7 +289,7 @@
       .map(
         (item) => `
           <li class="capability-item">
-            <div class="cap-icon tone-${item.tone}" aria-hidden="true">${ICONS[item.icon]}</div>
+            <div class="cap-icon" aria-hidden="true">${ICONS[item.icon]}</div>
             <div class="cap-copy">
               <h3>${item.title}</h3>
               <p>${item.desc}</p>
@@ -304,7 +303,6 @@
   function updateSlideCaption() {
     const t = TRANSLATIONS[currentLang];
     const slide = t.slides[currentSlide];
-    slideStepPill.textContent = `0${currentSlide + 1} / 0${SLIDE_IMAGES.length}`;
     slideTitle.textContent = slide.title;
     slideDesc.textContent = slide.desc;
 

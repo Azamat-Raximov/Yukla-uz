@@ -186,7 +186,9 @@
 
             <div class="lang-switcher" role="group" aria-label="Tilni tanlash">
               <button type="button" class="lang-btn is-active" data-lang="uz" aria-pressed="true">UZ</button>
+              <span class="lang-sep" aria-hidden="true">/</span>
               <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+              <span class="lang-sep" aria-hidden="true">/</span>
               <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
             </div>
           </div>
@@ -197,13 +199,12 @@
       <main class="container main-content">
         <!-- Compact Minimalist Hero -->
         <section class="hero">
-          <div class="hero-badge">
-            <span class="badge-dot" aria-hidden="true"></span>
-            <span data-i18n="heroBadge">O'zbekistondagi ilk o'zbekcha YouTube yuklovchi · Bepul va Ochiq kodli</span>
-          </div>
+          <p class="hero-eyebrow">
+            <span class="hero-eyebrow-mark" data-i18n="heroBadge">O'zbekistondagi ilk o'zbekcha YouTube yuklovchi · Bepul va Ochiq kodli</span>
+          </p>
 
           <h1 class="hero-title" data-i18n="heroTitle">
-            YouTube video, pleylist va subtitrlarni — oson yuklab oling.
+            YouTube video, pleylist va subtitrlarni oson yuklab oling.
           </h1>
 
           <p class="hero-subtitle" data-i18n="heroSubtitle">
@@ -321,10 +322,10 @@
                   <img src="./icon.png" alt="" width="16" height="16" />
                   <span>Yukla Uz</span>
                 </div>
-                <div class="window-dots" aria-hidden="true">
-                  <span class="dot dot-cream"></span>
-                  <span class="dot dot-peach"></span>
-                  <span class="dot dot-red"></span>
+                <div class="window-controls" aria-hidden="true">
+                  <svg viewBox="0 0 10 10" width="10" height="10"><line x1="1" y1="5" x2="9" y2="5" stroke="currentColor" stroke-width="1.2"/></svg>
+                  <svg viewBox="0 0 10 10" width="10" height="10"><rect x="1.5" y="1.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+                  <svg viewBox="0 0 10 10" width="10" height="10"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.2"/></svg>
                 </div>
               </div>
 
@@ -378,10 +379,9 @@
               </div>
             </div>
 
-            <!-- Caption & interactive auto-progress pills -->
+            <!-- Clean caption & interactive underline tabs -->
             <div class="carousel-meta">
               <div class="carousel-caption-block">
-                <span class="slide-step-pill" id="slide-step-pill">01 / 04</span>
                 <div class="slide-text">
                   <h3 class="slide-title" id="slide-title">Tushunarli va toza interfeys</h3>
                   <p class="slide-desc" id="slide-desc">YouTube video yoki pleylist havolasini joylang va darhol yuklab olishni boshlang.</p>
