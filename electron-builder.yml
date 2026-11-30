@@ -1,0 +1,32 @@
+appId: uz.yuklauz.app
+productName: Yukla Uz
+copyright: Copyright © 2026 Azamat Raximov
+directories:
+  output: release
+  buildResources: assets
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - assets/icon.png
+  - assets/icon.ico
+  - package.json
+win:
+  icon: assets/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Yukla Uz
+  installerIcon: assets/icon.ico
+  uninstallerIcon: assets/icon.ico
+portable:
+  artifactName: Yukla-Uz-Portable-${version}.exe
