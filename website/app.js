@@ -7,14 +7,14 @@
     './screenshots/04-subtitles.png',
   ];
 
-  const ICONS = {
-    uzbek: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>`,
-    playlist: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12H3"/><path d="M16 6H3"/><path d="M12 18H3"/><path d="m16 12 5 3-5 3v-6Z"/></svg>`,
-    subtitles: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="14" x="3" y="5" rx="2"/><path d="M7 15h4m4 0h2M7 11h2m4 0h4"/></svg>`,
-    quality: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8m-4-4v4"/><path d="m10 8 4 2.5-4 2.5V8Z"/></svg>`,
-    audio: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>`,
-    free: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/><circle cx="12" cy="12" r="4"/></svg>`,
-    shield: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>`,
+  const EMOJI_FILES = {
+    uzbek: './emojis/uzbek.png',
+    playlist: './emojis/playlist.png',
+    subtitles: './emojis/subtitles.png',
+    quality: './emojis/quality.png',
+    audio: './emojis/audio.png',
+    free: './emojis/free.png',
+    shield: './emojis/shield.png',
   };
 
   const TRANSLATIONS = {
@@ -26,9 +26,7 @@
       heroSubtitle: "O'z yo'nalishida O'zbekistonda yaratilgan birinchi to'liq o'zbekcha Windows dasturi — tezkor, reklamasiz va xavfsiz.",
       downloadBtn: 'Windows uchun yuklab olish',
       portableBtn: 'Portativ (.exe)',
-      heroNote: "Windows 10 / 11 x64 o'rnatuvchi (85 MB) · Reklamasiz · Ro'yxatdan o'tishsiz",
-      featuresKicker: 'Imkoniyatlar',
-      featuresHeading: 'Kerakli barcha imkoniyatlar — ortiqcha narsalarsiz.',
+      featuresHeading: 'Dastur imkoniyatlari',
       footerLicense: "MIT ochiq litsenziyasi · O'zbekistonda yaratilgan",
       footerSource: 'Manba kodi',
       footerReleases: 'Relizlar',
@@ -107,9 +105,7 @@
       heroSubtitle: "Uzbekistan's first native Uzbek-language YouTube downloader for Windows — fast, ad-free, and built for privacy.",
       downloadBtn: 'Download for Windows',
       portableBtn: 'Portable (.exe)',
-      heroNote: 'Windows 10 / 11 x64 installer (85 MB) · No ads · No account required',
-      featuresKicker: 'Capabilities',
-      featuresHeading: 'Everything you need, nothing in the way.',
+      featuresHeading: 'Software capabilities',
       footerLicense: 'MIT Open-Source License · Made in Uzbekistan',
       footerSource: 'Source Code',
       footerReleases: 'Releases',
@@ -188,9 +184,7 @@
       heroSubtitle: 'Первое в Узбекистане Windows-приложение в своей категории — полностью на узбекском языке, без рекламы и ограничений.',
       downloadBtn: 'Скачать для Windows',
       portableBtn: 'Портативная (.exe)',
-      heroNote: 'Установщик Windows 10 / 11 x64 (85 МБ) · Без рекламы · Без регистрации',
-      featuresKicker: 'Возможности',
-      featuresHeading: 'Всё нужное под рукой — ничего лишнего.',
+      featuresHeading: 'Возможности программы',
       footerLicense: 'Открытая лицензия MIT · Создано в Узбекистане',
       footerSource: 'Исходный код',
       footerReleases: 'Релизы',
@@ -289,7 +283,7 @@
       .map(
         (item) => `
           <li class="capability-item">
-            <div class="cap-icon" aria-hidden="true">${ICONS[item.icon]}</div>
+            <div class="cap-icon" aria-hidden="true"><img src="${EMOJI_FILES[item.icon]}" alt="" class="cap-emoji" width="24" height="24" /></div>
             <div class="cap-copy">
               <h3>${item.title}</h3>
               <p>${item.desc}</p>
