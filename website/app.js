@@ -8,6 +8,7 @@
   ];
 
   const ICONS = {
+    uzbek: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>`,
     playlist: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12H3"/><path d="M16 6H3"/><path d="M12 18H3"/><path d="m16 12 5 3-5 3v-6Z"/></svg>`,
     subtitles: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="14" x="3" y="5" rx="2"/><path d="M7 15h4m4 0h2M7 11h2m4 0h4"/></svg>`,
     quality: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8m-4-4v4"/><path d="m10 8 4 2.5-4 2.5V8Z"/></svg>`,
@@ -17,21 +18,108 @@
   };
 
   const TRANSLATIONS = {
-    en: {
-      pageTitle: 'Yukla Uz — Free Open-Source YouTube Downloader for Windows',
+    uz: {
+      pageTitle: 'Yukla Uz — YouTube video, pleylist, audio va subtitr yuklab olish (Bepul Windows dasturi)',
       navGithub: 'GitHub',
-      heroBadge: 'Free & Open-Source · Windows 10 / 11',
+      heroBadge: "O'zbekistondagi ilk o'zbekcha YouTube yuklovchi · Bepul va Ochiq kodli",
+      heroTitle: 'YouTube video, pleylist va subtitrlarni — oson yuklab oling.',
+      heroSubtitle: "O'z yo'nalishida O'zbekistonda yaratilgan birinchi to'liq o'zbekcha Windows dasturi — tezkor, reklamasiz va xavfsiz.",
+      downloadBtn: 'Windows uchun yuklab olish',
+      portableBtn: 'Portativ (.exe)',
+      heroNote: "Windows 10 / 11 x64 o'rnatuvchi (85 MB) · Reklamasiz · Ro'yxatdan o'tishsiz",
+      featuresKicker: 'Imkoniyatlar',
+      featuresHeading: 'Kerakli barcha imkoniyatlar — ortiqcha narsalarsiz.',
+      footerLicense: "MIT ochiq litsenziyasi · O'zbekistonda yaratilgan",
+      footerSource: 'Manba kodi',
+      footerReleases: 'Relizlar',
+      features: [
+        {
+          icon: 'uzbek',
+          tone: 'red',
+          title: "To'liq o'zbek tilida (O'zbekistonda ilk bor)",
+          desc: "O'z yo'nalishida O'zbekistondagi birinchi dastur — barcha menyu, tugma va xabarlar tushunarli o'zbek tilida.",
+        },
+        {
+          icon: 'playlist',
+          tone: 'red',
+          title: 'Butun YouTube pleylistlari',
+          desc: 'Pleylist havolasini tashlang — barcha videolarni birdaniga yoki faqat keraklilarini tanlab yuklang.',
+        },
+        {
+          icon: 'subtitles',
+          tone: 'peach',
+          title: 'Video bilan birga subtitrlar',
+          desc: 'Istalgan tildagi subtitrlarni (SRT, VTT, ASS, LRC) video bilan birga yuklang yoki fayl ichiga joylashtiring.',
+        },
+        {
+          icon: 'quality',
+          tone: 'cream',
+          title: 'Yuqori sifatli video',
+          desc: 'Videolarni 4K, 2K, 1080p yoki 720p tiniq sifatda MP4 formatida saqlang.',
+        },
+        {
+          icon: 'audio',
+          tone: 'peach',
+          title: 'Faqat audio yuklab olish',
+          desc: 'Musiqa, podkast va darslar uchun audioni MP3, M4A, WAV, OPUS yoki FLAC formatida ajratib oling.',
+        },
+        {
+          icon: 'free',
+          tone: 'lime',
+          title: 'Mutlaqo bepul',
+          desc: "Hech qanday reklama, obuna, tezlik cheklovi yoki yashirin to'lovlar yo'q.",
+        },
+        {
+          icon: 'shield',
+          tone: 'lime',
+          title: 'Ochiq kodli va xavfsiz',
+          desc: "Dasturning barcha kodi GitHub'da ochiq — xavfsizligini istalgan kishi tekshirishi mumkin.",
+        },
+      ],
+      slides: [
+        {
+          tab: 'Oyna',
+          title: 'Tushunarli va toza interfeys',
+          desc: 'YouTube video yoki pleylist havolasini joylang va darhol yuklab olishni boshlang.',
+        },
+        {
+          tab: 'Video',
+          title: 'Tezkor video yuklash',
+          desc: 'Yuklanish foizi, tezligi va qolgan vaqtni kuzating hamda tayyor faylni bir bosishda oching.',
+        },
+        {
+          tab: 'Pleylist',
+          title: "Pleylistni to'liq boshqarish",
+          desc: "Pleylistdagi videolarni qidiring, keraklilarini belgilang va sifatini tanlab navbatga qo'shing.",
+        },
+        {
+          tab: 'Subtitrlar',
+          title: 'Kerakli subtitrni tanlash',
+          desc: 'Subtitr tili va formatini tanlang, xohlasangiz uni bevosita video ichiga biriktiring.',
+        },
+      ],
+    },
+    en: {
+      pageTitle: "Yukla Uz — Uzbekistan's First Free Open-Source YouTube Downloader for Windows",
+      navGithub: 'GitHub',
+      heroBadge: "Uzbekistan's First in Its Category · Free & Open-Source",
       heroTitle: 'Download YouTube videos, playlists & subtitles — effortlessly.',
-      heroSubtitle: 'A clean, lightweight desktop app built for speed, high quality, and complete privacy.',
+      heroSubtitle: "Uzbekistan's first native Uzbek-language YouTube downloader for Windows — fast, ad-free, and built for privacy.",
       downloadBtn: 'Download for Windows',
       portableBtn: 'Portable (.exe)',
-      heroNote: 'Windows x64 installer (85 MB) · No ads · No account required',
+      heroNote: 'Windows 10 / 11 x64 installer (85 MB) · No ads · No account required',
       featuresKicker: 'Capabilities',
       featuresHeading: 'Everything you need, nothing in the way.',
-      footerLicense: 'MIT Open-Source License',
+      footerLicense: 'MIT Open-Source License · Made in Uzbekistan',
       footerSource: 'Source Code',
       footerReleases: 'Releases',
       features: [
+        {
+          icon: 'uzbek',
+          tone: 'red',
+          title: 'Entirely in Uzbek (First in Uzbekistan)',
+          desc: "Uzbekistan's first desktop downloader in its category — every button, menu, and status message is written in clear Uzbek.",
+        },
         {
           icon: 'playlist',
           tone: 'red',
@@ -93,20 +181,26 @@
       ],
     },
     ru: {
-      pageTitle: 'Yukla Uz — Бесплатный загрузчик YouTube с открытым кодом для Windows',
+      pageTitle: 'Yukla Uz — Первый в Узбекистане бесплатный загрузчик YouTube для Windows',
       navGithub: 'GitHub',
-      heroBadge: 'Бесплатно и Open-Source · Windows 10 / 11',
+      heroBadge: 'Первый в Узбекистане в своей категории · Бесплатно и Open-Source',
       heroTitle: 'Скачивайте видео, плейлисты и субтитры с YouTube — легко.',
-      heroSubtitle: 'Минималистичное и быстрое приложение для Windows без рекламы, подписок и ограничений.',
+      heroSubtitle: 'Первое в Узбекистане Windows-приложение в своей категории — полностью на узбекском языке, без рекламы и ограничений.',
       downloadBtn: 'Скачать для Windows',
       portableBtn: 'Портативная (.exe)',
-      heroNote: 'Установщик Windows x64 (85 МБ) · Без рекламы · Без регистрации',
+      heroNote: 'Установщик Windows 10 / 11 x64 (85 МБ) · Без рекламы · Без регистрации',
       featuresKicker: 'Возможности',
       featuresHeading: 'Всё нужное под рукой — ничего лишнего.',
-      footerLicense: 'Открытая лицензия MIT',
+      footerLicense: 'Открытая лицензия MIT · Создано в Узбекистане',
       footerSource: 'Исходный код',
       footerReleases: 'Релизы',
       features: [
+        {
+          icon: 'uzbek',
+          tone: 'red',
+          title: 'Полностью на узбекском языке (Первый в Узбекистане)',
+          desc: 'Первая в Узбекистане программа в своей категории — весь интерфейс, кнопки и подсказки полностью на понятном узбекском языке.',
+        },
         {
           icon: 'playlist',
           tone: 'red',
@@ -167,84 +261,9 @@
         },
       ],
     },
-    uz: {
-      pageTitle: 'Yukla Uz — Windows uchun bepul va ochiq kodli YouTube yuklovchi',
-      navGithub: 'GitHub',
-      heroBadge: 'Bepul va Ochiq kodli · Windows 10 / 11',
-      heroTitle: 'YouTube video, pleylist va subtitrlarni — oson yuklab oling.',
-      heroSubtitle: 'Tezkor, yengil va xavfsiz Windows dasturi — reklamasiz va cheklovlarsiz.',
-      downloadBtn: 'Windows uchun yuklab olish',
-      portableBtn: 'Portativ (.exe)',
-      heroNote: 'Windows x64 o\'rnatuvchi (85 MB) · Reklamasiz · Ro\'yxatdan o\'tishsiz',
-      featuresKicker: 'Imkoniyatlar',
-      featuresHeading: 'Kerakli barcha imkoniyatlar — ortiqcha narsalarsiz.',
-      footerLicense: 'MIT ochiq litsenziyasi',
-      footerSource: 'Manba kodi',
-      footerReleases: 'Relizlar',
-      features: [
-        {
-          icon: 'playlist',
-          tone: 'red',
-          title: 'Butun YouTube pleylistlari',
-          desc: 'Pleylist havolasini tashlang — barcha videolarni birdaniga yoki faqat keraklilarini tanlab yuklang.',
-        },
-        {
-          icon: 'subtitles',
-          tone: 'peach',
-          title: 'Video bilan birga subtitrlar',
-          desc: 'Istalgan tildagi subtitrlarni (SRT, VTT, ASS, LRC) video bilan birga yuklang yoki fayl ichiga joylashtiring.',
-        },
-        {
-          icon: 'quality',
-          tone: 'cream',
-          title: 'Yuqori sifatli video',
-          desc: 'Videolarni 4K, 2K, 1080p yoki 720p tiniq sifatda MP4 formatida saqlang.',
-        },
-        {
-          icon: 'audio',
-          tone: 'peach',
-          title: 'Faqat audio yuklab olish',
-          desc: 'Musiqa, podkast va darslar uchun audioni MP3, M4A, WAV, OPUS yoki FLAC formatida ajratib oling.',
-        },
-        {
-          icon: 'free',
-          tone: 'lime',
-          title: 'Mutlaqo bepul',
-          desc: 'Hech qanday reklama, obuna, tezlik cheklovi yoki yashirin to\'lovlar yo\'q.',
-        },
-        {
-          icon: 'shield',
-          tone: 'lime',
-          title: 'Ochiq kodli va xavfsiz',
-          desc: 'Dasturning barcha kodi GitHub\'da ochiq — xavfsizligini istalgan kishi tekshirishi mumkin.',
-        },
-      ],
-      slides: [
-        {
-          tab: 'Oyna',
-          title: 'Tushunarli va toza interfeys',
-          desc: 'YouTube video yoki pleylist havolasini joylang va darhol yuklab olishni boshlang.',
-        },
-        {
-          tab: 'Video',
-          title: 'Tezkor video yuklash',
-          desc: 'Yuklanish foizi, tezligi va qolgan vaqtni kuzating hamda tayyor faylni bir bosishda oching.',
-        },
-        {
-          tab: 'Pleylist',
-          title: 'Pleylistni to\'liq boshqarish',
-          desc: 'Pleylistdagi videolarni qidiring, keraklilarini belgilang va sifatini tanlab navbatga qo\'shing.',
-        },
-        {
-          tab: 'Subtitrlar',
-          title: 'Kerakli subtitrni tanlash',
-          desc: 'Subtitr tili va formatini tanlang, xohlasangiz uni bevosita video ichiga biriktiring.',
-        },
-      ],
-    },
   };
 
-  let currentLang = 'en';
+  let currentLang = 'uz';
   let currentSlide = 0;
   let timerId = null;
   let isPaused = false;
@@ -295,7 +314,7 @@
     });
   }
 
-  function applyLanguage(lang) {
+  function applyLanguage(lang, updateUrl = false) {
     if (!TRANSLATIONS[lang]) return;
     currentLang = lang;
     const t = TRANSLATIONS[lang];
@@ -316,6 +335,13 @@
       btn.setAttribute('aria-pressed', String(active));
     });
 
+    if (updateUrl && window.history && window.history.replaceState) {
+      const url = new URL(window.location.href);
+      if (lang === 'uz') url.searchParams.delete('lang');
+      else url.searchParams.set('lang', lang);
+      window.history.replaceState({}, '', url);
+    }
+
     renderCapabilities(lang);
     updateSlideCaption();
   }
@@ -326,7 +352,6 @@
       tab.classList.remove('is-active');
       tab.setAttribute('aria-selected', String(isActive));
       if (isActive) {
-        // Force reflow so the CSS linear progress bar restarts cleanly
         void tab.offsetWidth;
         tab.classList.add('is-active');
       }
@@ -366,7 +391,7 @@
   // Language switcher listeners
   langButtons.forEach((btn) => {
     btn.addEventListener('click', () => {
-      applyLanguage(btn.dataset.lang);
+      applyLanguage(btn.dataset.lang, true);
     });
   });
 
@@ -444,7 +469,9 @@
     { passive: true }
   );
 
-  // Initialize default language (English) and carousel
-  applyLanguage('en');
+  // Respect optional ?lang=en or ?lang=ru query param; default is Uzbek (uz)
+  const urlLang = new URLSearchParams(window.location.search).get('lang');
+  const initialLang = urlLang && TRANSLATIONS[urlLang] ? urlLang : 'uz';
+  applyLanguage(initialLang, false);
   goToSlide(0);
 })();

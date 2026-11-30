@@ -5,7 +5,7 @@
 <h1 align="center">Yukla Uz</h1>
 
 <p align="center">
-  A fast, free, and open-source Windows desktop app for downloading YouTube videos, playlists, audio, and subtitles.
+  Uzbekistan's first native Uzbek-language, free, and open-source Windows desktop app for downloading YouTube videos, playlists, audio, and subtitles.
 </p>
 
 <p align="center">
@@ -25,6 +25,7 @@
 
 ## Features
 
+- **Entirely in Uzbek (First in Uzbekistan)** — Uzbekistan's first desktop downloader in its category, crafted from the ground up with a clear, native Uzbek interface.
 - **Full YouTube Playlists** — Paste any playlist link to download the entire list or cherry-pick specific videos with a single click.
 - **Built-in Subtitles** — Download subtitles in SRT, VTT, ASS, or LRC alongside your video, or embed them directly into the file.
 - **High-Quality Video** — Save videos in crisp 4K, 2K, 1080p, 720p, or lower resolutions (MP4, MKV, WebM).

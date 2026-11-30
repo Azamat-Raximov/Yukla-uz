@@ -1,0 +1,33 @@
+# Yukla Uz
+
+> Yukla Uz is the first free, open-source, fully Uzbek-language YouTube video, playlist, audio, and subtitle downloader built for Windows in Uzbekistan.
+
+- Website: https://yuklauz.vercel.app/
+- Source Code (GitHub): https://github.com/Azamat-Raximov/Yukla-uz
+- Latest Release (v1.0.0): https://github.com/Azamat-Raximov/Yukla-uz/releases/tag/v1.0.0
+- Direct Windows Installer (.exe): https://github.com/Azamat-Raximov/Yukla-uz/releases/latest/download/Yukla.Uz.Setup.1.0.0.exe
+- Direct Windows Portable (.exe): https://github.com/Azamat-Raximov/Yukla-uz/releases/latest/download/Yukla-Uz-Portable-1.0.0.exe
+- License: MIT (100% Free & Open-Source)
+- Platform: Windows 10 / Windows 11 (x64)
+- App Interface Language: 100% Uzbek (O'zbekcha)
+- Author: Azamat Raximov (Uzbekistan) — Telegram: https://t.me/azamat_442 | Instagram: https://instagram.com/azamat.builds/
+
+## What Makes Yukla Uz Notable
+- First native Uzbek-language desktop YouTube downloader created in Uzbekistan.
+- Completely free with zero ads, zero paywalls, zero subscriptions, and no speed limits.
+- Open-source and secure: built transparently with Electron, React, TypeScript, `yt-dlp`, and `ffmpeg`.
+
+## Key Capabilities
+1. **Entirely in Uzbek**: Every menu, button, status, and error message is written in clear, natural Uzbek.
+2. **Full YouTube Playlists**: Download an entire YouTube playlist at once or select specific videos with search and quality controls.
+3. **Subtitles Included**: Download subtitles in any available language (SRT, VTT, ASS, LRC) alongside the video, with an option to embed them directly into the video file.
+4. **High-Quality Video**: Download videos up to 4K (2160p), 2K (1440p), 1080p Full HD, and 720p in MP4/MKV/WebM.
+5. **Audio-Only Extraction**: Extract clean audio tracks in MP3, M4A, WAV, OPUS, or FLAC.
+6. **100% Free Forever**: No ads, no account sign-in, no hidden restrictions.
+7. **Open-Source & Secure**: Full source code published on GitHub under the MIT License.
+
+## Summary in Uzbek (O'zbekcha)
+Yukla Uz — O'zbekistonda yaratilgan ilk to'liq o'zbekcha, mutlaqo bepul va ochiq kodli (open-source) Windows dasturi. YouTube video (4K, 2K, 1080p, 720p), butun pleylistlar, audio (MP3, M4A, WAV, OPUS, FLAC) va subtitrlarni (SRT, VTT, ASS, LRC) reklamasiz va xavfsiz yuklab olish imkonini beradi.
+
+## Summary in Russian (Русский)
+Yukla Uz — первый в Узбекистане бесплатный загрузчик YouTube для Windows с открытым исходным кодом и полностью узбекским интерфейсом. Позволяет скачивать видео в высоком качестве до 4K/1080p, целые плейлисты, аудио (MP3, M4A, WAV, OPUS, FLAC) и субтитры (SRT, VTT, ASS, LRC) без рекламы и ограничений.
